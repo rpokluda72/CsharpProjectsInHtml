@@ -1,0 +1,104 @@
+/* Token colors approximating VS Code's Dark+ and Light+ themes. */
+
+:root[data-theme="dark"] {
+  --code-bg: #1e1e1e;
+  --code-fg: #d4d4d4;
+  --code-line-hover: #2a2d2e;
+  --code-ln-fg: #858585;
+  --tok-kw: #569cd6;
+  --tok-str: #ce9178;
+  --tok-chr: #d69d85;
+  --tok-num: #b5cea1;
+  --tok-com: #6a9955;
+  --tok-doc: #6a9955;
+  --tok-pre: #9b9b9b;
+  --tok-type: #4ec9b0;
+  --tok-method: #dcdcaa;
+  --tok-attr: #9cdcfe;
+  --match-bg: #613214;
+  --match-current-bg: #a45c1a;
+}
+
+:root[data-theme="light"] {
+  --code-bg: #ffffff;
+  --code-fg: #1e1e1e;
+  --code-line-hover: #f3f3f3;
+  --code-ln-fg: #237893;
+  --tok-kw: #0000ff;
+  --tok-str: #a31515;
+  --tok-chr: #a31515;
+  --tok-num: #098658;
+  --tok-com: #008000;
+  --tok-doc: #008000;
+  --tok-pre: #808080;
+  --tok-type: #267f99;
+  --tok-method: #795e26;
+  --tok-attr: #b5860b;
+  --match-bg: #ffe58f;
+  --match-current-bg: #ff9632;
+}
+
+.code-lines {
+  background: var(--code-bg);
+  color: var(--code-fg);
+  font-family: "Cascadia Code", "Cascadia Mono", Consolas, "Courier New", monospace;
+  font-size: 13px;
+  line-height: 1.5;
+  border-radius: 6px;
+  overflow-x: auto;
+  counter-reset: line;
+}
+
+.code-lines .line {
+  display: flex;
+  white-space: pre;
+}
+
+.code-lines .line:hover {
+  background: var(--code-line-hover);
+}
+
+.code-lines .ln {
+  flex: 0 0 auto;
+  width: 3.5em;
+  text-align: right;
+  padding-right: 1em;
+  color: var(--code-ln-fg);
+  user-select: none;
+  opacity: 0.8;
+}
+
+.code-lines .ln::before {
+  counter-increment: line;
+  content: counter(line);
+}
+
+.code-lines .code {
+  flex: 1 1 auto;
+  padding-right: 1em;
+}
+
+.tok-kw { color: var(--tok-kw); }
+.tok-str { color: var(--tok-str); }
+.tok-chr { color: var(--tok-chr); }
+.tok-num { color: var(--tok-num); }
+.tok-com { color: var(--tok-com); font-style: italic; }
+.tok-doc { color: var(--tok-doc); font-style: italic; }
+.tok-pre { color: var(--tok-pre); }
+.tok-type { color: var(--tok-type); }
+.tok-method { color: var(--tok-method); }
+.tok-attr { color: var(--tok-attr); }
+
+.code-lines .code mark.search-hit {
+  background: var(--match-bg);
+  color: inherit;
+  border-radius: 2px;
+}
+.code-lines .code mark.search-hit.current {
+  background: var(--match-current-bg);
+}
+
+pre.code-block {
+  margin: 0.75em 0;
+  padding: 0;
+}

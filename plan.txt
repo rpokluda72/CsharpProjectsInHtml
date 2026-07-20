@@ -1,0 +1,60 @@
+I have many projects/application in my local folders. I would like to create overview of those projects. It will be used as a preview of the code in my projects with search functionality. It is better to have it visible from one place than open VS Code window for each project. And it is almost impossible to search in different projects.
+For C# it is in folder "C:\Users\roman\Work\Teach\C#\projects".
+Create application "My C# projects" with html static pages.
+Use folder "C:\Users\roman\Work\Teach\C#\ProjectsInHtml" for that.
+Create readmi file.
+Left menu panel will contain grouped menu items, sub-menues if it is needed, similar structere like it is structured in local disc. 
+Main panel will contain selected page/project. 
+Add search feature to the left panel to find pages with search text.
+Add "Collapse all", "Search all" functionality to the left panel.
+Add search feature to the main panel to find search text on page. Number of search results, next/previos buttons and clear search input will be nice.
+Add option for light/dark mode.
+
+Most of files in folders are ".cs" files. It is code in C#. It should be visible on page like in VS Code, so key words, literals, method names, class names,... etc. should have specific font color. 
+Include those file types: cs, md (README.md only probably), html, png
+Skip those file types:csproj, slnx
+Skip those folders: bin, obj, .vs
+If you will see other file type or folder which are not important and can be skipped so do it.
+You can create some setting file with skipped files and folders. Maybe in the future I would like to skip some not important/test/incorrect project from transformation process to html. 
+Project can include pictures/png files. Most of them has name screen*.png. Add those pictures on the page. 
+As I wrote, most of the files are cs files with the code and it would be nice to have Copy button to be able copy whole code.
+
+Scripts which go throw all projects and create html files should be designed as repeatable. I will run it in the future in case of project change, new project, etc. Result of transform scripts will be folder with the static html files. I will copy this folder to some shared place.
+
+You can create one html page at first to see and confirm visage and functionality of the html page for one .cs file. We will discuss improvemts on this first page and than you can transform the rest of project files. If it is not needed, because transformation will be done by scripts and it does not mater how many files will be transformed, so we can tune up it after that.
+
+If you see some other improvements or tips, so you can suggest it to me.
+
+Search functionality on left panel should search text in the code in all pages and filter folders in left panel by search results. Filter files by name is not needed for me. Why you add Search all button on left panel ? Folders should be filtered by serach input content withou confirm button. Other funct. is fine.
+
+
+I have another projects, but those are in Python. 
+Projects are in folder "C:\Users\roman\Work\Teach\Python\projects".
+I would like to create static pages from those projects the same way like for C# projects. It will be in folder "C:\Users\roman\Work\Teach\Python\ProjectsInHtml".
+There are different file types and folders to transform or skip. In Python is code stored in py files.
+What do you think ? Is it better to copy scripts and features for transformation from "C:\Users\roman\Work\Teach\C#\ProjectsInHtml" and have both versions for C# and Python, or have one transformation project and use it for both languages by some setting etc. ?
+
+Those folders are specific. Contains html pages in structure and should be shown as preview, not as a code like in others html files. Files index.html files are like menu page and have links to sub-pages.
+-C:\Users\roman\Work\Teach\Python\projects\PythonAll\learn-python3\notebooks\beginner\html
+-C:\Users\roman\Work\Teach\Python\projects\PythonAll\learn-python3\notebooks\intermediate\html
+
+I have new similar idea like for projects. I have documents for C# in folder C:\Users\roman\Work\Teach\C#\docs.
+What do you think to create static html pages for those documents like for projects ? Has it sense ? Can you see any problems ?
+I'm just thinking only. 
+
+I noticed that you have one javasript file with the content of html pages. Is it correct way ? It is due to the search in code feature probably.
+What about to separate it to more files by main folders. It is question only.
+
+Another questions :
+1. There are many code parts, pictures, tables, etc. - would it be visible on page like in doc ?
+2. If I open document in MS Word I can see and like navigation panel. It is like menu items in html. Is it possible to have two panels for each doc ? Left as menu navigation panel and main for the content. Or any other solution for my needs ?
+3. It will be complicated to have one engine for projects and docs. You will cretae new project (DocsInHtmlEngine) probaly. Am I right ?
+
+
+I did not mention that I will need the similar transformation forPython like in case of projects.
+Documents for Python are in folder C:\Users\roman\Work\Teach\Python\docs. Like in case of C# all were copied as pdf.
+You can create engine to C:\Users\roman\Work\Teach\DocsInHtmlEngine like C:\Users\roman\Work\Teach\ProjectsInHtmlEngine for projects.
+
+Some pdf files have navigatin part ("Obsah" or "Table of Contents"). It is usefull to go to concrete page/part of pdf. If I want to swith to another part I have to return back to navigation part at the beginning and it is boring. Can you see way how to improve it. It would be nice to see navigation in left menu panel as a sub-menu of pdf-file link. If it is complicated, I can live without that.
+
+Folder C:\Users\roman\Work\Teach\Python\docs\IT Network contains several docs file (in sub folders too). Could you go thow it open each docs in Word and save it withe the same name to the same location, but as pdf, so thre will be two files with the same name, but new one with pdf type will be added.

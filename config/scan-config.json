@@ -1,0 +1,26 @@
+{
+  "_comment": "Settings for ProjectsInHtmlEngine\\build\\generate.js. Edit and re-run generate.cmd - no code changes needed for everyday tweaks.",
+
+  "sourceRoot": "C:\\Users\\roman\\Work\\Teach\\C#\\projects",
+  "outputDir": "../dist",
+  "siteTitle": "My C# Projects",
+  "primaryExt": "cs",
+
+  "includeExtensions": ["cs", "md", "html", "png"],
+
+  "_comment_filenameFilters": "Per-extension filename whitelist (wildcard patterns, case-insensitive). An extension with no entry here is not filtered by name (every file with that extension is included). Use [\"*\"] to be explicit about 'include all'.",
+  "filenameFilters": {
+    "md": ["README.md"],
+    "png": ["screen*.png"]
+  },
+
+  "skipFolderNames": ["bin", "obj", ".vs", ".git", ".vscode", ".idea", "node_modules", "packages", "TestResults"],
+
+  "_comment_skipProjects": "Folder names (relative to sourceRoot, top-level project folders) to exclude entirely from the site. Add a project name here to drop it from a future build without deleting anything on disk.",
+  "skipProjects": [],
+
+  "_comment_skipPaths": "Specific relative paths (folders or files, relative to sourceRoot, forward slashes) to exclude. Useful for excluding a single sub-project or a stray file without skipping the whole top-level project.",
+  "skipPaths": [],
+
+  "maxFileSizeBytes": 2000000
+}

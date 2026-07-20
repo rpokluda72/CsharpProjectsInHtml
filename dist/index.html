@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="en" data-theme="dark">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>My C# Projects</title>
+<link rel="stylesheet" href="assets/app.css">
+<link rel="stylesheet" href="assets/highlight.css">
+</head>
+<body>
+<div class="app">
+  <header class="app-header">
+    <button class="icon-btn" id="homeBtn" style="font-weight:600;font-size:14px" title="Back to overview">My C# Projects</button>
+    <span class="subtitle" id="headerSubtitle"></span>
+    <span class="spacer"></span>
+    <button class="icon-btn" id="themeToggle" title="Toggle light/dark mode">🌓 Theme</button>
+  </header>
+
+  <div class="app-body">
+    <aside class="sidebar">
+      <div class="sidebar-toolbar">
+        <div class="search-box">
+          <span>🔍</span>
+          <input type="text" id="treeSearch" placeholder="Search code in all files…">
+          <button class="clear-btn" id="treeSearchClear" title="Clear">✕</button>
+        </div>
+        <div class="toolbar-row">
+          <button class="icon-btn" id="collapseAllBtn">▸ Collapse all</button>
+          <button class="icon-btn" id="expandAllBtn">▾ Expand all</button>
+        </div>
+        <div class="search-summary" id="treeSearchSummary"></div>
+      </div>
+      <div class="sidebar-scroll" id="sidebarScroll">
+        <div id="treeRoot"></div>
+      </div>
+      <div class="stats-line" id="statsLine"></div>
+    </aside>
+
+    <main class="main">
+      <div class="main-toolbar">
+        <div class="breadcrumb" id="breadcrumb">Select a file from the left panel</div>
+        <div class="page-search" id="pageSearch" style="display:none">
+          <input type="text" id="pageSearchInput" placeholder="Find in page…">
+          <span class="count" id="pageSearchCount"></span>
+          <button id="pageSearchPrev" title="Previous match (Shift+Enter)">↑</button>
+          <button id="pageSearchNext" title="Next match (Enter)">↓</button>
+          <button id="pageSearchClear" title="Clear (Esc)">✕</button>
+        </div>
+        <button class="copy-btn" id="copyBtn" style="display:none">📋 Copy code</button>
+      </div>
+      <div class="main-content" id="mainContent">
+        <div class="empty-state">Loading…</div>
+      </div>
+    </main>
+  </div>
+</div>
+
+<div class="lightbox hidden" id="lightbox"><img id="lightboxImg" src="" alt=""></div>
+
+<script src="assets/highlight.js"></script>
+<script src="data/data.js"></script>
+<script src="assets/app.js"></script>
+</body>
+</html>
